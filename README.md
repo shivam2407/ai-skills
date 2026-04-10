@@ -19,7 +19,7 @@ A framework for sorting AI behavior guidance into the right container: **S**kill
 
 **Read the full writeup:**
 - [Part 1: The STICH framework + how to write Skills](https://medium.com/@shivarawat24/your-ai-coding-agent-ignores-half-your-rules-you-wrote-them-in-the-wrong-place-678069dc0466)
-- Part 2: Worked example (coming soon)
+- [Part 2: Worked example](https://medium.com/p/a643e4881d27)
 
 ## How to use
 

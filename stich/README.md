@@ -46,4 +46,4 @@ Commands:      1 file   → .claude/commands/
 Hooks:         4 rules  → .claude/hooks.json
 ```
 
-Full walkthrough: [Part 2 article](https://medium.com/@shivarawat24) (link coming soon)
+Full walkthrough: [Part 2: Worked example](https://medium.com/p/a643e4881d27)
